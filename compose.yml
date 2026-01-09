@@ -1,0 +1,10 @@
+services:
+  hosting:
+    container_name: nginx
+    image: c6a82067c48
+    ports:
+    - "32485:80"
+    volumes:
+    - nginx_data:/data
+volumes:
+  nginx_data:
